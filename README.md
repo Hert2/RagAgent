@@ -86,9 +86,9 @@ RAGagent/
     ├── doc/              # Sample documents for ingestion
     │   ├── 最后一碗面.docx
     │   └── 藏起来的信.pdf
-    ├── doc/              # Sample documents for ingestion
-    │   ├── 最后一碗面.docx
-    │   └── 藏起来的信.pdf
+    ├── temp/              # Sample documents for ingestion
+    │   ├── 最后一碗面_doc.pkl
+    │   └── 藏起来的信_doc.pkl
     ├── run.py            # Script to run the agent and query documents
     ├── temp/             # Temporary files (e.g., vector store cache)
     └── tool/             # Custom tools for the RAG pipeline
@@ -206,9 +206,9 @@ RAGagent/
     ├── doc/              # Sample documents for ingestion
     │   ├── 最后一碗面.docx
     │   └── 藏起来的信.pdf
-    ├── doc/              # Sample documents for ingestion
-    │   ├── 最后一碗面.docx
-    │   └── 藏起来的信.pdf
+    ├── temp/              # Sample documents for ingestion
+    │   ├── 最后一碗面_doc.pkl
+    │   └── 藏起来的信_doc.pkl
     ├── run.py            # Script to run the agent and query documents
     ├── temp/             # Temporary files (e.g., vector store cache)
     └── tool/             # Custom tools for the RAG pipeline
